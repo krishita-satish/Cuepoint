@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * CUEPOINT AUTHORITATIVE DESIGN SYSTEM
+ * Private intelligence terminal × premium research publication
+ * Strict tokens — zero purple AI gradients, zero glassmorphism.
+ */
+@layer base {
+  :root {
+    /* Canvas: #FAF8F4 | Surface: #FFFFFF | Elevated: #F3F1EC | Border: #E2DFD7 */
+    --background: 40 33% 97%;
+    --foreground: 210 15% 8%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 8%;
+    --elevated: 43 22% 94%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 8%;
+
+    /* Primary Accent (Blue): #1D4ED8 */
+    --primary: 224 76% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary / Elevated Surface: #F3F1EC */
+    --secondary: 43 22% 94%;
+    --secondary-foreground: 210 15% 12%;
+
+    /* Muted / Secondary Text: #5C6470 */
+    --muted: 43 20% 93%;
+    --muted-foreground: 216 10% 40%;
+
+    --accent: 43 22% 92%;
+    --accent-foreground: 210 15% 8%;
+
+    /* Semantic Status Tokens */
+    /* Signal / Momentum: #0F766E */
+    --signal: 175 77% 26%;
+    /* Warning / Saturation: #B45309 */
+    --warning: 26 90% 37%;
+    /* Decline / Risk: #B91C1C */
+    --destructive: 0 74% 42%;
+    --destructive-foreground: 0 0% 100%;
+    /* Evidence / Neutral: #6B7280 */
+    --evidence: 220 9% 46%;
+
+    --border: 44 17% 86%;
+    --input: 44 17% 84%;
+    --ring: 224 76% 48%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Canvas: #0B0D10 | Surface: #121519 | Elevated: #181C22 | Border: #232830 */
+    --background: 216 19% 5%;
+    --foreground: 43 23% 94%;
+    --card: 214 16% 8%;
+    --card-foreground: 43 23% 94%;
+    --elevated: 216 17% 11%;
+    --popover: 214 16% 8%;
+    --popover-foreground: 43 23% 94%;
+
+    /* Primary Accent (Blue): #4F83FF */
+    --primary: 222 100% 65%;
+    --primary-foreground: 216 19% 5%;
+
+    /* Elevated Surface: #181C22 */
+    --secondary: 216 17% 11%;
+    --secondary-foreground: 43 23% 92%;
+
+    /* Secondary Text: #9BA3AF */
+    --muted: 216 17% 12%;
+    --muted-foreground: 216 11% 65%;
+
+    --accent: 216 17% 14%;
+    --accent-foreground: 43 23% 95%;
+
+    /* Semantic Status Tokens */
+    /* Signal / Momentum: #2DD4BF */
+    --signal: 172 66% 50%;
+    /* Warning / Saturation: #F59E0B */
+    --warning: 38 92% 50%;
+    /* Decline / Risk: #F87171 */
+    --destructive: 0 91% 71%;
+    --destructive-foreground: 216 19% 5%;
+    /* Evidence / Neutral: #8B93A1 */
+    --evidence: 218 11% 59%;
+
+    --border: 217 16% 16%;
+    --input: 217 16% 18%;
+    --ring: 222 100% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/15 selection:text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
